@@ -312,6 +312,26 @@ footer{
   .cta-h2{font-size:19px}
 }
 .cta-bridge{text-align:center;font-size:14px;line-height:1.9;color:var(--ink-mute,#7a6f5f);letter-spacing:.04em;margin:40px 8px -24px}
+.calc{margin:32px 0 8px;padding:28px 26px 24px;background:var(--paper,#FFFDF8);border:1px solid var(--rule);border-radius:6px}
+.calc-head{font-size:16px;font-weight:700;color:var(--ink);letter-spacing:.06em;display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.calc-head::before{content:'';width:16px;height:1.5px;background:var(--gold);flex:none}
+.calc-intro{font-size:13.5px;line-height:1.9;color:var(--ink-soft);margin:0 0 12px}
+.calc-row{display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-bottom:1px dashed var(--rule);font-size:14px;color:var(--ink-soft)}
+.calc-in{display:flex;align-items:center;gap:6px}
+.calc-in input{width:110px;padding:7px 10px;border:1px solid var(--gold);border-radius:4px;font-size:16px;text-align:right;font-family:inherit;background:#fff;color:var(--ink)}
+.calc-in em{font-style:normal;font-size:13px;color:var(--ink-mute);width:16px}
+.calc-out{margin-top:18px}
+.calc-line{display:flex;justify-content:space-between;padding:6px 0;font-size:14px;color:var(--ink-soft)}
+.calc-line b{color:var(--ink);font-weight:700}
+.calc-line.sum{border-top:1px solid var(--rule);margin-top:4px;padding-top:10px}
+.calc-line.sum b{color:var(--gold)}
+.calc-big{text-align:center;padding:18px 12px;border:1px solid var(--rule);border-radius:6px;background:rgba(168,133,71,.06)}
+.calc-big .tag{display:inline-block;margin-bottom:6px;padding:2px 10px;border:1px dashed var(--gold);border-radius:999px;font-size:11px;letter-spacing:.12em;color:var(--gold)}
+.calc-big .l{font-size:12px;letter-spacing:.24em;color:var(--ink-mute);font-weight:500}
+.calc-big .n{font-size:32px;font-weight:900;color:var(--gold);letter-spacing:.04em;line-height:1.4;margin-top:4px}
+.calc-big .s{font-size:13px;color:var(--ink-soft);margin-top:4px;letter-spacing:.04em}
+.calc-note{margin-top:14px;font-size:11.5px;line-height:1.8;color:var(--ink-mute);letter-spacing:.03em}
+@media (max-width:520px){.calc{padding:24px 18px 20px}.calc-in input{width:88px}}
 </style>
 </head>
 <body>
@@ -320,8 +340,8 @@ footer{
 
   <header class="hero">
     <div class="hero-meta">加薪的分配策略<span class="dot"></span>閱讀時間 4 分鐘</div>
-    <h1>加薪 5000，<span class="num">三年後存款卻沒變</span></h1>
-    <p class="hero-sub">加薪不會讓你變有錢，怎麼「分配」才會——而且能現在過得更好、未來又存得到。</p>
+    <h1>加薪的錢，<span class="num">怎麼留得下來？</span></h1>
+    <p class="hero-sub">同樣加薪 3,000，一個人全部花掉，<br>一個人花一半、投一半。<br>差別在加薪後，有沒有每個月先把一半分出去。</p>
     <div class="hero-rule"></div>
   </header>
 
@@ -339,7 +359,7 @@ footer{
       <div class="about-role">吳 昌 韋 ・ @ceo.wei</div>
       <div class="about-rule"></div>
       <p class="about-bio">我在幫<strong>靠時間和體力賺錢的人</strong>，找到適合自己的財務配置方式，<strong>打造源源不絕的第二筆收入</strong>。</p>
-      <p class="about-bio">我看過太多人加薪後反而更緊——錢被「生活升級」悄悄吃掉，三年後薪水多了、存款卻沒動。後來我才看懂：<strong>加薪會不會讓你變有錢，差別不在金額，在加薪那天的「分配動作」</strong>。這套策略，就是把那個動作講清楚。</p>
+      <p class="about-bio">很多人加薪後反而更緊，錢被「生活升級」慢慢吃掉，薪水多了、存款卻沒動。<strong>加薪後能不能把錢留下來，關鍵在加薪那天的「分配動作」</strong>。這套策略，就是把那個動作講清楚。</p>
       <div class="about-tag">做 自 己 的 富 一 代</div>
     </div>
 
@@ -348,7 +368,7 @@ footer{
       <ul>
         <li><span class="num">01</span><span>加薪為什麼總是「無感蒸發」</span></li>
         <li><span class="num">02</span><span>生活升級的陷阱：人是按比例花錢的</span></li>
-        <li><span class="num">03</span><span>加薪當天該做的分配動作，3 步上手</span></li>
+        <li><span class="num">03</span><span>加薪當天該做的分配動作，3 步＋試算</span></li>
       <li><span class="num">→</span><span>最後送你一個 3 分鐘的理財人格測驗</span></li>
 </ul>
     </div>
@@ -359,13 +379,13 @@ footer{
       <span class="chapter-no">01</span>
       <span class="chapter-label">痛點</span>
     </div>
-    <h2 class="h2">加薪 5000，半年後就像沒發生過</h2>
+    <h2 class="h2">加薪 3,000，半年後就像沒發生過</h2>
     <p class="h2-sub">錢沒有消失，它被「生活升級」吃掉了</p>
 
     <div class="pain-block">
-      <p>同事加薪 5000，慶祝完吃了一頓好的。三年後我問他存款多少，他笑說「差不多吧」。<strong>加薪 5000、存款一樣——這不是巧合，是規律</strong>。</p>
-      <p>為什麼？因為人是「按比例花錢」的動物。月薪 4 萬吃 80 元便當，加到 4.5 萬就開始吃 120 元。叫「生活升級」，聽起來很合理。</p>
-      <p>直到三年後你想存錢，發現薪水多了 1.5 萬、存款卻沒動。<strong>「等加薪再來存」，正是讓你永遠存不到的那句話</strong>。</p>
+      <p>加薪 3,000，每天多一杯手搖、多兩個訂閱、外送多叫幾次，差不多就花完了。<strong>薪水變多、存款一樣，這種事很常見</strong>。</p>
+      <p>為什麼？因為收入變多，開銷很容易跟著變多。月薪 4 萬吃 80 元便當，加薪後就開始吃 120 元。叫「生活升級」，聽起來很合理。</p>
+      <p>三年加了三次、每次 3,000，薪水多了 9,000，存款卻沒動。<strong>「等加薪再來存」，很容易一直存不到</strong>。</p>
     </div>
 
     <div class="pull-soft">
@@ -379,8 +399,8 @@ footer{
       <span class="chapter-no">02</span>
       <span class="chapter-label">解析</span>
     </div>
-    <h2 class="h2">分配，不是叫你把加薪全存起來</h2>
-    <p class="h2-sub">而是讓現在過得更好、未來也存得到</p>
+    <h2 class="h2">分配，是現在和未來都顧到</h2>
+    <p class="h2-sub">現在過得更好，未來也存得到</p>
 
     <div class="layers">
 
@@ -389,10 +409,10 @@ footer{
           <span class="layer-id">01</span>
         </div>
         <h3>先分配，再升級</h3>
-        <p>加薪那天，正確的動作不是把它全花掉、也不是硬存。<strong>是先把一部分當天就自動轉去「未來的你」，剩下的才拿去升級生活</strong>。順序對了，加薪才會既改善現在、又留得住。</p>
+        <p>加薪那天，<strong>先把一部分自動轉去「未來的你」，剩下的才拿去升級生活</strong>。順序對了，加薪才會既改善現在、又留得住。</p>
         <div class="layer-note">
           <div class="lbl">提醒</div>
-          <p>順序很關鍵：先轉走，再花。靠意志力「月底剩多少存多少」，幾乎都會剩 0。</p>
+          <p>順序很關鍵：先轉走，再花。靠意志力「月底剩多少存多少」，常常剩不了多少。</p>
         </div>
       </article>
 
@@ -401,7 +421,7 @@ footer{
           <span class="layer-id">02</span>
         </div>
         <h3>留一塊明確給「現在」</h3>
-        <p>分配不是要你過苦日子。<strong>刻意留一部分加薪去提升生活品質，讓你真的有感、不委屈</strong>——有感，這套才撐得久；全部硬存，下個月就破功。</p>
+        <p>分配不用過苦日子。<strong>刻意留一部分加薪去提升生活品質，讓你真的有感、不委屈</strong>。有感，這套才撐得久；全部硬存，很容易下個月就破功。</p>
         <div class="layer-note">
           <div class="lbl">提醒</div>
           <p>「現在的快樂」也是預算的一格，光明正大地花，比偷偷亂花健康。</p>
@@ -459,8 +479,57 @@ footer{
 
     </div>
 
+
+    <div class="calc" id="raisecalc">
+      <div class="calc-head">30 秒試算：加薪投一半，<br>放久了會變多少？</div>
+      <p class="calc-intro">填你這次加薪多少、想拿幾成去投、打算放幾年，馬上看到結果。</p>
+      <div class="calc-big">
+        <div class="tag" id="r_tag">範例：加薪 3,000、投 50%、放 25 年</div>
+        <div class="l">放到最後，累計約</div>
+        <div class="n" id="r_main">約 143 萬</div>
+        <div class="s" id="r_sub">全部拿去花的人：這筆加薪沒留下任何錢</div>
+        <div class="s" style="font-size:11.5px;color:var(--ink-mute)">假設情境：每年都 <span class="r_rt">8</span>% 的試算，實際有賺有賠</div>
+      </div>
+      <div class="calc-out">
+        <div class="calc-line"><span>每月拿去投</span><b id="r_inv">約 1,500</b></div>
+        <div class="calc-line"><span>每月還是能多花</span><b id="r_spend">約 1,500</b></div>
+        <div class="calc-line"><span>放 10 年後</span><b id="r_y10">約 27.4 萬</b></div>
+        <div class="calc-line"><span>放進去的本金</span><b id="r_pri">約 45 萬</b></div>
+        <div class="calc-line sum"><span>放到最後累計</span><b id="r_end">約 143 萬</b></div>
+      </div>
+      <div style="margin-top:18px">
+        <div class="calc-row"><span>這次加薪（每月）</span><div class="calc-in"><input id="r_amt" type="number" inputmode="numeric" value="3000" min="0"><em>元</em></div></div>
+        <div class="calc-row"><span>拿幾成去投</span><div class="calc-in"><input id="r_pct" type="number" inputmode="numeric" value="50" min="0" max="100"><em>%</em></div></div>
+        <div class="calc-row"><span>打算放幾年</span><div class="calc-in"><input id="r_yrs" type="number" inputmode="numeric" value="25" min="1" max="50"><em>年</em></div></div>
+        <div class="calc-row"><span>假設年化報酬</span><div class="calc-in"><input id="r_rate" type="number" inputmode="decimal" value="8" min="0" max="15" step="0.5"><em>%</em></div></div>
+      </div>
+      <p class="calc-note">這不是一定：<span class="r_rt">8</span>% 只是方便試算的假設，不是保證，也不代表每年都拿得到。實際會漲也會跌，有些年份會賠錢；累計金額含你放進去的本金，按月複利、每月月底投入計算。</p>
+    </div>
+    <script>
+    (function(){
+      var $=function(i){return document.getElementById(i)};
+      function f(n){ if(n>=10000){var w=Math.round(n/1000)/10;return '約 '+(w>=100?Math.round(w):(w%1===0?w.toFixed(0):w.toFixed(1)))+' 萬'} return '約 '+Math.round(n).toLocaleString('en-US') }
+      function fv(m,r,months){var i=r/12,b=0;for(var k=0;k<months;k++){b=b*(1+i)+m}return b}
+      function calc(edited){
+        var a=Math.max(0,parseFloat($('r_amt').value)||0),p=Math.min(100,Math.max(0,parseFloat($('r_pct').value)||0)),
+            y=Math.min(50,Math.max(1,Math.round(parseFloat($('r_yrs').value)||1))),r=Math.min(15,Math.max(0,parseFloat($('r_rate').value)||0))/100;
+        var m=a*p/100,end=fv(m,r,y*12);
+        if(edited){$('r_tag').textContent='你的結果：加薪 '+a.toLocaleString('en-US')+'、投 '+p+'%、放 '+y+' 年、年化 '+(Math.round(r*1000)/10)+'%'}
+        document.querySelectorAll('.r_rt').forEach(function(e){e.textContent=String(Math.round(r*1000)/10)});
+        $('r_main').textContent=f(end);$('r_end').textContent=f(end);
+        $('r_inv').textContent=f(m);$('r_spend').textContent=f(a-m);
+        $('r_y10').textContent=y>=10?f(fv(m,r,120)):'—';
+        $('r_pri').textContent=f(m*12*y);
+      }
+      ['r_amt','r_pct','r_yrs','r_rate'].forEach(function(i){$(i).addEventListener('input',function(){calc(true)})});
+      calc(false);
+    })();
+    </script>
+
     <div class="bridge">
-      <p>每個人適合的分配方式不一樣，<strong>先從了解自己開始</strong>。</p>
+      <p>看到這裡，你心裡可能會冒出這幾個問題：</p>
+      <p><strong>・加薪的錢，投幾成才不會影響生活？<br>・投進去的錢，要放在哪裡比較適合我？<br>・我的目標要存到多少、花多久？</strong></p>
+      <p>這些沒有標準答案，跟你的收入、開銷，還有你能接受多少起伏有關。<strong>先從了解自己開始</strong>。</p>
     </div>
   </section>
 
@@ -483,7 +552,7 @@ footer{
 
   <footer>
     <div class="foot-handle">@ ceo.<span class="g">wei</span></div>
-    <div class="foot-disclaim">本文為個人觀點與經驗整理，不構成投資、稅務、保險商品建議。</div>
+    <div class="foot-disclaim">本內容單純分享，不構成任何投資建議。試算以假設年化 8%、按月複利、每月月底投入計算，僅供參考，非報酬預測，也不代表保證或固定的收益；投資有賺有賠，本金可能虧損。「源源不絕的第二筆收入」為概念說明。理財人格測驗結果僅供自我了解，不構成個人化投資或保險建議。</div>
   </footer>
 
 </main>
