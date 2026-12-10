@@ -466,7 +466,7 @@ pre.prompt{margin:0;padding:18px 18px;background:var(--bg-warm);border:1px solid
 <div class="step"><div class="step-num">02</div><div class="step-body"><h4>登入，看一下自動連上了什麼</h4><p>照畫面登入帳號。同一個 Meta 帳號底下的 Facebook、Instagram 可能會<strong>自動連上</strong>。到「<strong>設定 → 連接器</strong>」看一下，不想讓它碰的帳號，就在這裡斷開。</p></div></div>
 <div class="step"><div class="step-num">03</div><div class="step-body"><h4>關掉「協助改善 AI 模型」</h4><p>「<strong>設定 → 資料控制項</strong>」，把「協助改善我們的 AI 模型」關掉。新帳號<strong>預設是開的</strong>，關掉之後，你的對話就不會被拿去訓練。</p></div></div>
 <div class="step"><div class="step-num">04</div><div class="step-body"><h4>對外動作，一律先問你</h4><p>「<strong>設定 → 權限</strong>」，把付款、寄信、發文這類對外動作改成「<strong>一律詢問</strong>」。它要做之前會跳出確認畫面，<strong>你按同意才會執行</strong>。</p></div></div>
-<div class="step"><div class="step-num">05</div><div class="step-body"><h4>寫好它的規矩（Soul）</h4><p>點助理的頭像，進「Identity」頁，<strong>Soul（規矩）和 Memory（記憶）都在這裡</strong>。把下面這段貼給它，之後每次都會照做。</p></div></div>
+<div class="step"><div class="step-num">05</div><div class="step-body"><h4>寫好它的規矩（Soul）</h4><p>點助理的頭像，進「Identity」頁，<strong>Soul（規矩）和 Memory（記憶）都在這裡</strong>。把下面這段貼給它，之後它會照這段做。規矩不等於鎖，App 設定裡的「先問你」也要開著。</p></div></div>
 </div>
 <div class="prompt-wrap"><p class="prompt-tag">指令・幫 Muse 立規矩（第一次就貼）</p><pre class="prompt" id="p0">請把以下規則合併進你的 Soul 檔案，之後每次都照做：
 1. 一律用繁體中文回覆，時間用台灣時間。
@@ -535,14 +535,14 @@ pre.prompt{margin:0;padding:18px 18px;background:var(--bg-warm);border:1px solid
 
 <section><div class="chapter-mark"><span class="chapter-no">05</span><span class="chapter-label">用法五</span></div><h2 class="h2">訂閱費、保費，<br>一次算清楚</h2><p class="h2-sub">每月扣一點，一年加起來嚇一跳</p>
 <div class="pain-block">
-<p>影音、音樂、雲端空間、健身房，一個月幾百塊不覺得多。<strong>全部加起來乘 12，才知道一年花多少。</strong></p>
+<p>影音、音樂、雲端空間、健身房，一個月幾百塊不覺得多。<strong>月繳的乘 12，再加上年繳的，才知道一年花多少。</strong></p>
 <p>保費也是，很多是一年繳一次，<strong>集中在某幾個月，那個月就特別緊</strong>。先叫 Muse 從信箱找出來，再用下面的小工具算。</p>
 </div>
 <div class="prompt-wrap"><p class="prompt-tag">指令・找出所有固定扣款</p><pre class="prompt" id="p51">找出我 Gmail 裡過去 12 個月的訂閱扣款和保費繳費通知。
 1. 列成表：名稱、每次金額、多久扣一次（每月或每年）、最近一次扣款日。
-2. 全部換算成「一個月平均多少」和「一年總共多少」。
+2. 同一筆扣款的重複通知只算一次，全部換算成「一個月平均多少」和「一年總共多少」。
 3. 列出保費集中在哪幾個月繳。
-4. 標出我可能很久沒在用的訂閱，讓我自己決定要不要退訂，不要幫我退。</pre><button class="copy-btn" data-t="p51">複製這段指令</button></div>
+4. 列出所有訂閱給我，我自己標哪些不用了，不要幫我退訂。</pre><button class="copy-btn" data-t="p51">複製這段指令</button></div>
 
 <div class="calc" id="fx">
   <div class="calc-head">一年固定支出體檢</div>
@@ -572,7 +572,7 @@ pre.prompt{margin:0;padding:18px 18px;background:var(--bg-warm);border:1px solid
 2. 7 天內要繳的帳單和金額。
 3. 昨天到現在的重要信件，一封一句話說重點。
 4. 今天的天氣，要不要帶傘。
-整份不超過 10 行。</pre><button class="copy-btn" data-t="p61">複製這段指令</button><p class="tip">第一週先看它抓得對不對。漏了什麼直接跟它說，例如「帳單那段少抓了電信費」，它下次就會補上。</p></div></section>
+整份不超過 10 行。</pre><button class="copy-btn" data-t="p61">複製這段指令</button><p class="tip">第一週先看它抓得對不對。漏了什麼直接跟它說，例如「帳單那段少抓了電信費」，下次再核對一次有沒有補上。</p></div></section>
 
 <section><div class="chapter-mark"><span class="chapter-no">＋</span><span class="chapter-label">自己組</span></div><h2 class="h2">指令產生器：<br>填空就做出你的指令</h2><p class="h2-sub">上面沒有的事，照這個格式交代就好</p>
 <div class="pain-block">
@@ -627,7 +627,7 @@ pre.prompt{margin:0;padding:18px 18px;background:var(--bg-warm);border:1px solid
 
 <footer>
     <div class="foot-handle">@ ceo<span class="g">.wei</span></div>
-    <div class="foot-disclaim">本內容單純分享，不構成任何投資建議。Muse 為 Meta 之產品，與本人無從屬關係；功能、設定位置、方案與台灣開放範圍，依 2026 年 9–12 月 Meta 官方新聞稿，與數位時代、104 職場力、INSIDE、未來商務、壹蘋新聞網、ezone、Fast Company 等報導整理，介面與功能可能更新，實際以 Meta 官方最新說明為準。文中指令為使用範例，AI 的回覆可能有誤，金額、日期請自行核對；請勿將密碼、身分證字號等個資提供給 AI。使用 AI 操作 IG 帳號（例如退追）之風險由使用者自行評估，請避免短時間大量操作。文中提及之影音、購物等服務僅為舉例，不構成推薦。「一年固定支出體檢」為依你填入數字的簡單加總，未計入利息與通膨，不代表任何商品報酬。「源源不絕的第二筆收入」為概念說明，不代表固定或保證的收入。理財人格測驗結果僅供自我了解，不構成個人化投資或保險建議。</div>
+    <div class="foot-disclaim">本內容單純分享，不構成任何投資建議。Muse 為 Meta 之產品，與本人無從屬關係；功能、設定位置、方案與台灣開放範圍，依 2026 年 9–12 月 Meta 官方新聞稿，與數位時代、104 職場力、INSIDE、未來商務、壹蘋新聞網、ezone、Fast Company 等報導整理，介面與功能可能更新，實際以 Meta 官方最新說明為準。文中指令為使用範例，AI 的回覆可能有誤，金額、日期請自行核對；請勿將密碼、身分證字號等個資提供給 AI，也不要連接他人（例如客戶）的信箱或提供他人資料。使用 AI 操作 IG 帳號（例如退追）之風險由使用者自行評估，請避免短時間大量操作。文中提及之影音、購物等服務僅為舉例，不構成推薦。「一年固定支出體檢」為依你填入數字的簡單加總，未計入利息與通膨，不代表任何商品報酬。「源源不絕的第二筆收入」為概念說明，不代表固定或保證的收入。理財人格測驗結果僅供自我了解，不構成個人化投資或保險建議。</div>
   </footer>
 </main>
 <script>
