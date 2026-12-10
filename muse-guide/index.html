@@ -355,6 +355,14 @@ footer{
 .prompt-tag{font-size:11px;letter-spacing:.3em;color:var(--gold-deep);font-weight:700;margin:0 0 8px;display:flex;align-items:center;gap:10px}
 .prompt-tag::before{content:'';width:16px;height:1.5px;background:var(--gold)}
 pre.prompt{margin:0;padding:18px 18px;background:var(--bg-warm);border:1px solid var(--rule);border-radius:6px;white-space:pre-wrap;word-break:break-word;font-family:inherit;font-size:14px;line-height:1.95;color:var(--ink);letter-spacing:.03em}
+.invite{margin-top:14px;padding:16px 18px;border:1px solid var(--gold);background:rgba(168,133,71,.08);border-radius:3px}
+.invite p{margin:0}
+.invite .inv-h{font-size:15px;font-weight:900;color:var(--ink);letter-spacing:.04em;margin-bottom:6px}
+.invite .inv-code{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:8px 0}
+.invite #inv{font-size:24px;font-weight:900;letter-spacing:.18em;color:var(--ink)}
+.invite .copy-btn{margin-top:0}
+.invite .inv-link{display:inline-block;font-size:14.5px;font-weight:700;color:var(--gold);text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:1px}
+.invite .inv-note{margin-top:8px;font-size:12.5px;color:var(--ink-mute)}
 .copy-btn{margin-top:10px;display:inline-block;padding:10px 18px;font-family:inherit;font-size:13.5px;font-weight:700;letter-spacing:.1em;color:var(--ink);background:var(--bg);border:1px solid var(--gold);border-radius:3px;cursor:pointer}
 .copy-btn.done{background:var(--gold);color:#fff}
 .tip{margin-top:12px;font-size:13px;line-height:1.85;color:var(--ink-mute);letter-spacing:.03em}
@@ -462,7 +470,8 @@ pre.prompt{margin:0;padding:18px 18px;background:var(--bg-warm);border:1px solid
 <p>能做的事多，<strong>所以第一次一定要先把規矩設好</strong>。下面 5 步照做，之後的 8 個用法才用得安心。</p>
 </div>
 <div class="steps-card">
-<div class="step"><div class="step-num">01</div><div class="step-body"><h4>下載，認明開發者 Meta</h4><p>App Store、Google Play 搜「<strong>Muse from Meta</strong>」，下載前看一下開發者是不是 Meta，<strong>不要裝到山寨 App</strong>。電腦也能用：網頁版 muse.ai，或 Mac 版。年滿 18 歲才能使用，台灣現在不用排候補。</p></div></div>
+<div class="step"><div class="step-num">01</div><div class="step-body"><h4>下載，認明開發者 Meta</h4><p>App Store、Google Play 搜「<strong>Muse from Meta</strong>」，下載前看一下開發者是不是 Meta，<strong>不要裝到山寨 App</strong>。電腦也能用：網頁版 muse.ai，或 Mac 版。年滿 18 歲才能使用，台灣現在不用排候補。</p>
+<div class="invite"><p class="inv-h">用我的邀請碼，<br>你我各拿 10 億枚 Muse 代幣</p><p>加入後 <strong>48 小時內</strong>，到「設定」輸入邀請碼：</p><p class="inv-code"><span id="inv">3EIN75</span><button class="copy-btn" data-t="inv">複製邀請碼</button></p><a class="inv-link" href="https://muse.ai/join" target="_blank" rel="noopener">前往 muse.ai/join 加入 →</a><p class="inv-note">你用了，我也會拿到一樣的代幣；不用邀請碼也完全可以用。</p></div></div></div>
 <div class="step"><div class="step-num">02</div><div class="step-body"><h4>登入，看一下自動連上了什麼</h4><p>照畫面登入帳號。同一個 Meta 帳號底下的 Facebook、Instagram 可能會<strong>自動連上</strong>。到「<strong>設定 → 連接器</strong>」看一下，不想讓它碰的帳號，就在這裡斷開。</p></div></div>
 <div class="step"><div class="step-num">03</div><div class="step-body"><h4>關掉「協助改善 AI 模型」</h4><p>「<strong>設定 → 資料控制項</strong>」，把「協助改善我們的 AI 模型」關掉。新帳號<strong>預設是開的</strong>，關掉之後，你的對話就不會被拿去訓練。</p></div></div>
 <div class="step"><div class="step-num">04</div><div class="step-body"><h4>對外動作，一律先問你</h4><p>「<strong>設定 → 權限</strong>」，把付款、寄信、發文這類對外動作改成「<strong>一律詢問</strong>」。它要做之前會跳出確認畫面，<strong>你按同意才會執行</strong>。</p></div></div>
@@ -592,7 +601,7 @@ pre.prompt{margin:0;padding:18px 18px;background:var(--bg-warm);border:1px solid
 1. 照「工作、帳單、照片、其他」建四個資料夾，把檔案分進去。
 2. 檔名看不出內容的，在清單上標出來，不要改名。
 3. 不要刪任何檔案。
-4. 做完給我一份清單：哪個檔案放到哪個資料夾。</pre><button class="copy-btn" data-t="p81">複製這段指令</button><p class="tip">目前只有 <strong>Mac 桌面版</strong>。整理檔案要開「完整磁碟存取」，不用的時候到「隱私權與安全性」關掉；刪檔、傳訊息之前它會先問你。<strong>放客戶資料、保單的資料夾不要交給它。</strong>第一次先拿一個小資料夾試，確認分得對再交給它整個桌面。</p></div></section>
+4. 做完給我一份清單：哪個檔案放到哪個資料夾。</pre><button class="copy-btn" data-t="p81">複製這段指令</button><p class="tip">目前只有 <strong>Mac 桌面版</strong>。整理檔案要開「完整磁碟存取」，<strong>這個權限涵蓋整台 Mac</strong>，有客戶資料的工作電腦不要開，不用的時候到「隱私權與安全性」關掉。權限設成先詢問，指令裡寫明不要刪檔。<strong>放客戶資料、保單的資料夾不要交給它。</strong>第一次先拿一個小資料夾試，確認分得對再交給它整個桌面。</p></div></section>
 
 <section><div class="chapter-mark"><span class="chapter-no">＋</span><span class="chapter-label">自己組</span></div><h2 class="h2">指令產生器：<br>填空就做出你的指令</h2><p class="h2-sub">上面沒有的事，照這個格式交代就好</p>
 <div class="pain-block">
