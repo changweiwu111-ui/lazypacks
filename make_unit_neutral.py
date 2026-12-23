@@ -21,7 +21,9 @@ SLUGS = ("allocation-tool retire-300 cashflow-calc dividend-design first-invest 
          # 2026-10-15 新增 2 份（30萬配方／ETF 底牌，KH681 影片文案用）
          "thirty-recipe etf-roles "
          # 2026-10-29 新增 3 份（出國／J卡／領錢，KH681 影片文案用；J卡推薦碼走 ?ref=）
-         "travel-fund jcard-guide monthly-20k").split()
+         "travel-fund jcard-guide monthly-20k "
+         # 2026-12-23 新增（所得稅輪播，KH681 經營範本用）
+         "tax-guide-2027").split()
 
 S1 = "算出來的數字，直接回給傳這份給你的人，請他幫你看一眼。"
 S2 = "想整個聊一次，就回頭找傳這份給你的人，跟他說「想聊聊」就好。"
@@ -194,8 +196,18 @@ SENT["monthly-20k"] = [
   ('<h2 class="h2">在算你的數字之前，<br>先讓你知道我是誰</h2>', '<h2 class="h2">在算你的數字之前，<br>先看這份在講什麼</h2>'),
 ]
 
+SENT["tax-guide-2027"] = [
+  ('<p class="h2-sub">先認識一下</p>', '<p class="h2-sub">明年 5 月報稅前，花 4 分鐘看完</p>'),
+  ('<li><span class="num">→</span><span>最後有理財人格測驗和財務週報</span></li>', '<li><span class="num">→</span><span>看完，找傳這份給你的人一起看</span></li>'),
+  ('重點，我幫你整理好了。', '重點，都整理在這裡。'),
+  ('<p>每個人的答案不一樣，<br>先看看你是哪一種人。</p>', '<p>每個人的答案不一樣，<br>先把你的狀況想一遍。</p>'),
+  ('「源源不絕的第二筆收入」為概念說明，不代表固定或保證的收益。理財人格測驗結果僅供自我了解，不構成個人化投資或保險建議。', ''),
+]
+
 # 2026-10-29：測驗卡／填表卡（連韋總 LINE、表單）整張換成中性諮詢卡
 NEUTRAL_CTA = {
+  "tax-guide-2027": ("少繳的錢怎麼放，<br><span class=\"g\">找人一起看一次</span>",
+                     "先補生活費，還是每個月固定投資，每個人的狀況都不一樣。"),
   "travel-fund": ("你的出國預算，<br><span class=\"g\">找人一起算一次</span>",
                   "三個地方怎麼分、本金怎麼累積，每個人的收入跟存款都不一樣。"),
   "monthly-20k": ("你的月領目標，<br><span class=\"g\">找人一起算一次</span>",
@@ -209,6 +221,10 @@ def neutral_cta(s, t):
         return t
     h2, body = NEUTRAL_CTA[s]
     t = _remove_div_block(t, i)
+    if s == "tax-guide-2027":  # 測驗＋週報兩張卡都拿掉
+        j = t.find('<div class="cta-card">')
+        if j != -1:
+            t = _remove_div_block(t, j)
     card = ('<div class="cta-card">\n  <h2 class="cta-h2">' + h2 + '</h2>\n  <div class="cta-rule"></div>\n'
             '  <p class="cta-body">' + body + '</p>\n  <p class="cta-body">' + S2 + '</p>\n</div>\n')
     return t[:i] + card + t[i:]
